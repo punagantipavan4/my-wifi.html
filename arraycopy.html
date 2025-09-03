@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <script>
+        let products= ["groundnut","maida","oil","papers"];
+        let getproducts=() =>{
+            let data="";
+            for (let i=0;i<products.length;i++){
+                    data+="<p>"+products[i]+"</p>";
+           }
+            // console.log(data);
+            document.getElementById("products").innerHTML=data
+        }
+        let propproduct=()=>{
+           let newProduct=document.getElementById("msg").value
+            products.push(newProduct);
+            console.log(products)
+            getproducts();
+        }
+        </script>
+
+        <style>
+
+        </style>
+    </head>
+    <body onload="getproducts()">
+     <h1> Array Maniplucation</h1>
+     <p>
+        Enter Product Name:<input type="text" id="msg"/>
+         <button onclick="propproduct()">Problem product</button>
+    </p>
+        <div id="products"> Nothing data..</div>
+    </body>
+</html>

@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <script>
+         let books = ["maths","science","english","social"];
+         let getbooks=()=>{
+            let data="";
+            for (let i=0;i<books.length;i++){
+                data+="<p>"+books[i]+"</p>"
+            }
+            // console.log(data);
+            document.getElementById("book").innerHTML=data
+         }
+         let Save=()=>{
+            let newBook=document.getElementById("msg").value
+            books.push(newBook);
+            console.log(books)
+            getbooks();
+         }
+        </script>
+
+        <style>
+
+        </style>
+    </head>
+    <body onload="getbooks()">
+        <h1>Array Maniplucation</h1>
+        <p>
+            Enter Book Name:<input type= "text" id="msg"/>
+            <button onClick="Save()">Save book</button>
+        </p>
+        <div id="book">No data...</div>
+    </body>
+</html>
