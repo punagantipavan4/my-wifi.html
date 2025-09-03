@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title>Array values</title>
+        <script>
+            let names=["pavan","naveen","partha","khadar","aravind","lokesh"]
+            let Display=()=>{
+                let newnames=document.getElementById("Persons").value
+                let index=Number(newnames)
+                if(index>=0 && index<names.length){
+                document.getElementById("msg").innerHTML="value:"+names+[index];
+                console.log(names)
+                }else{
+                document.getElementById("msg").innerHTML="invaild index.please join the names between a to "+(names.length -1);
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <h1>names will be shows </h1>
+        <input type="text" placeholder="Enter index" id="Persons"/>
+        <button onClick="Display()">save button</button>
+        <div id="msg"></div>
+    </body>
+</html>

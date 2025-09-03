@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Show Item by Index</title>
+</head>
+<body>
+
+<input type="number" id="indexInput"/><br><br/>
+
+<button onclick="showItem()">Show Item</button><br><br/>
+
+<div id="items">
+  <div id="item0">2</div>
+  <div id="item1">11</div>
+  <div id="item2">25</div>
+  <div id="item3">31</div>
+  <div id="item4">45</div>
+</div>
+
+<script>
+let showItem = function() {
+    let index = document.getElementById("indexInput").value;
+
+    index = Number(index);
+
+    document.getElementById("item0")
+    document.getElementById("item1")
+    document.getElementById("item2")
+    document.getElemnetById("item3")
+    document.getElementById("item4")
+
+    if (index === 0) {
+      document.getElementById("item0")
+    } else if (index === 1) {
+      document.getElementById("item1")
+    } else if (index === 2) {
+      document.getElementById("item2")
+    } else if(index===3) {
+      document.getElementId("item3")
+    } else if(index===4) {
+      document.getElementById("item4")
+    } else{
+      alert("Please enter 0, 1,2,3,4,5.");
+    }
+  }
+
+  window.onload = function () {
+    document.getElementById("item0")
+    document.getElementById("item1")
+    document.getElementById("item2")
+    document.getElementById("item3")
+    document.getElementByid("item4")
+ };
+</script>
+
+</body>
+</html>

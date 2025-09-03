@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>shows the values</title>
+      <script>
+       let items=["2","11","25","31","45"]
+       let display=()=>{
+    let newData=document.getElementById("indexno").value;
+    let index=Number(newData);
+    if (index>=0 && index <items.length){
+    document.getElementById("msg").innerHTML="value:"+items[index];
+    }else{
+        document.getElementById("msg").innerHTML="invalid index. please enter a number between 0 and " +(items.length -1);
+    }
+}
+</script>
+</head>
+<body>
+<h1>array</h1>
+<input type="text" placeholder="Enter Index" id="indexno"/>
+<br><br/>
+<button onclick ="display()">Display element</button>
+<br><br/>
+<div id="msg"></div>
+</body>
+</html>
